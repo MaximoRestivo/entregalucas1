@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+ul{
+    margin-left: 20px;
+    margin-top: 20px;
+    text-decoration: none;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(113, 110, 110);
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+p{
+ margin-top: 15px;
+ margin-bottom: 15px;
+}
+
+h1{
+    font-size: 75px;
+    font-weight: bolder;
+}
+
+h2{
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+.TITLE1{
+    margin-top: 125px;
+    margin-bottom: 60px;
+}
+.SUBTITLE1{
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+.SUBTITLE2{
+    margin-top: 18px;
+    margin-bottom: 18px;
+    font-weight: lighter;
+    color: rgb(17, 160, 144);
+}
+
+.INFO1{
+    margin-top: 3px;
+    margin-bottom: 3px;
+}    
+
+h4{
+    color: rgb(76, 78, 77);
+}
+
